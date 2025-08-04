@@ -1,0 +1,23 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: a3aa8623-42de-4843-a358-e21fd2ffa2b1
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  # github:
+  # To autogenerate a Table of Contents, run "myst init --write-toc"
+  toc:
+    - file: "index.md"
+    - file: "foo.md"
+      children:
+        - pattern: "foo/bar/index.md"
+          hidden: true
+    - file: "baz.md"
+      hidden: true
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
